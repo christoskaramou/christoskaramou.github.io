@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "settings": {
+    "budgetSec": 900,
+    "jev": "auto",
+    "maxBlocks": 2
+  },
+  "setups": {},
+  "tests": [
+    {
+      "id": "portfolio-links",
+      "name": "Static portfolio links, metadata, and CV checks",
+      "covers": "The portfolio entry page resolves HTML and CSS assets (including og:image), avoids file:// CORS font preloads, lazy-loads the hidden editor capture, sets Open Graph/Twitter card tags, and keeps the public CV PDF free of phone numbers.",
+      "paths": [
+        "index.html",
+        "style.css",
+        "assets/**"
+      ],
+      "command": "python3 .testpool/tests/links.py",
+      "commandWindows": "python .testpool/tests/links.py",
+      "cost": "cheap",
+      "timeoutSec": 15,
+      "origin": {
+        "problem": "Missing local/CSS/og:image assets, file:// font preload CORS errors, or unredacted phone numbers break static Pages hosting.",
+        "fix": "Verify HTML/CSS/og:image paths, lazy editor loading, social metadata, and CV PDF redaction.",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "portfolio-responsive",
+      "name": "Responsive project grid stacks when column border drops",
+      "covers": "In style.css, .project-pair collapses to grid-template-columns: 1fr at max-width: 740px when its column divider border is removed.",
+      "paths": [
+        "style.css",
+        "index.html"
+      ],
+      "command": "python3 .testpool/tests/responsive.py",
+      "commandWindows": "python .testpool/tests/responsive.py",
+      "cost": "cheap",
+      "timeoutSec": 10,
+      "origin": {
+        "problem": ".project-pair stripped its column border at 740px while staying two-column until 520px, cramping CTAs.",
+        "fix": "Move .project-pair 1fr stacking into @media (max-width: 740px).",
+        "date": "2026-11-30"
+      }
+    }
+  ]
+}

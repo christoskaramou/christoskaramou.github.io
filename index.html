@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181b19">
+  <meta name="description" content="Christos Karamoustos is a C++ graphics programmer in Larisa, Greece. Explore PhasmaEngine, shipped game credits, and rendering work across consoles, VR, and WebGPU.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://christoskaramou.github.io/">
+  <meta property="og:title" content="Christos Karamoustos — Graphics Programmer">
+  <meta property="og:description" content="Rendering systems, shipped games, and PhasmaEngine, my independent C++ engine.">
+  <meta property="og:image" content="https://christoskaramou.github.io/assets/chess-render.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Christos Karamoustos — Graphics Programmer</title>
+  <link rel="canonical" href="https://christoskaramou.github.io/">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="identity">
+        <a class="wordmark" href="#top" aria-label="Christos Karamoustos, home">ck<span>.</span></a>
+        <span class="location">Larisa, Greece</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#credits">Credits</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↘</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Graphics programmer</p>
+          <h1 id="name">Christos <em>Karamoustos</em></h1>
+          <p class="lead">I build renderers in C++ and help games run on the hardware they ship on. My work spans console ports, VR, and a native WebGPU runtime.</p>
+          <div class="actions">
+            <a class="button" href="#credits">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="cv-link" href="assets/Christos-Karamoustos-CV.pdf" download>Download CV <span class="download-icon" aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <figure class="viewer">
+          <fieldset class="capture">
+            <legend class="sr-only">PhasmaEngine image view</legend>
+            <input class="sr-only" type="radio" name="view" id="render" checked>
+            <input class="sr-only" type="radio" name="view" id="editor">
+            <div class="viewer-bar">
+              <span class="viewer-title"><i class="viewport-icon" aria-hidden="true"></i>PhasmaEngine</span>
+              <span class="view-switch">
+                <label for="render">Render</label>
+                <label for="editor">Editor</label>
+              </span>
+            </div>
+            <div class="frame">
+              <a class="render-view" href="assets/chess-render.webp" aria-label="Open the full-size chess render">
+                <img src="assets/chess-render.webp" width="1779" height="949" fetchpriority="high" alt="Sunlight through a tall window behind carved chess pieces rendered in PhasmaEngine.">
+                <span class="expand" aria-hidden="true">↗</span>
+              </a>
+              <a class="editor-view" href="assets/chess-editor.webp" aria-label="Open the full PhasmaEngine editor capture">
+                <img src="assets/chess-editor.webp" width="2048" height="1095" loading="lazy" alt="The same chess scene inside PhasmaEngine, with its scene hierarchy and property inspector visible.">
+                <span class="expand" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </fieldset>
+          <figcaption><span><i class="caption-rule" aria-hidden="true"></i>A Beautiful Game</span><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ABeautifulGame">Scene credits <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="credits" class="credits section" aria-labelledby="credits-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="credits-title">Game <em>credits</em></h2>
+          <a class="text-link" href="#experience">View experience <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="games">
+          <li><a href="https://www.rockstargames.com/reddeadredemption/">
+            <div class="poster"><img src="assets/red-dead-redemption.webp" width="300" height="450" loading="lazy" alt=""></div>
+            <h3>Red Dead Redemption</h3>
+            <p>Double Eleven</p>
+          </a></li>
+          <li><a href="https://www.ageofempires.com/games/age-of-empires-iv/">
+            <div class="poster"><img src="assets/age-of-empires-iv.webp" width="300" height="450" loading="lazy" alt=""></div>
+            <h3>Age of Empires IV</h3>
+            <p>Double Eleven</p>
+          </a></li>
+          <li><a href="https://rimworldgame.com/">
+            <div class="poster"><img src="assets/rimworld.webp" width="300" height="450" loading="lazy" alt=""></div>
+            <h3>RimWorld</h3>
+            <p>Double Eleven</p>
+          </a></li>
+          <li><a href="https://grounded.obsidian.net/">
+            <div class="poster"><img src="assets/grounded.webp" width="300" height="450" loading="lazy" alt=""></div>
+            <h3>Grounded</h3>
+            <p>Double Eleven</p>
+          </a></li>
+          <li><a href="https://store.steampowered.com/app/1733890/Warhammer_40000_Battle_Sister/">
+            <div class="poster"><img src="assets/battle-sister.webp" width="300" height="450" loading="lazy" alt=""></div>
+            <h3>Warhammer 40,000: Battle Sister</h3>
+            <p>Pixel Toys</p>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="projects-title">Independent <em>projects</em></h2>
+          <a class="text-link" href="https://github.com/christoskaramou">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <article class="engine">
+          <div class="engine-intro">
+            <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Personal engine · Since May 2018</p>
+            <h3>PhasmaEngine</h3>
+            <p>I built a C++20 engine around a shared rendering interface for Vulkan and DirectX 12, with an experimental WebGPU layer. It includes an editor with MCP automation, an animator, asset cooker, player, and profiler.</p>
+            <a class="underlink" href="https://github.com/christoskaramou/PhasmaEngine">Explore the source <span aria-hidden="true">↗</span></a>
+          </div>
+          <dl class="engine-spec">
+            <div><dt>Visibility</dt><dd>GPU Hi-Z culling, visibility buffer, mesh and cluster LOD</dd></div>
+            <div><dt>Lighting</dt><dd>Hybrid ray tracing, probe-based GI, radiance caching, screen probes</dd></div>
+            <div><dt>Shaders</dt><dd>Render graph, MaterialX / OpenPBR to Slang, HLSL via DXC</dd></div>
+            <div><dt>Platforms</dt><dd>Windows, Linux, Android, and WebGPU</dd></div>
+          </dl>
+        </article>
+        <div class="project-pair">
+          <article>
+            <p class="overline">50 WebGPU browser demos &amp; samples</p>
+            <h3>PhasmaProjects</h3>
+            <p>Fifty playable WebGPU games in the browser alongside native samples: chess with Stockfish and LAN play, a solar-system simulation, a voxel world, an RTS, and a physics sandbox.</p>
+            <div class="project-links"><a class="underlink" href="https://christoskaramou.github.io/PhasmaProjects/">Play 50 WebGPU demos <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/christoskaramou/PhasmaProjects">Source <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article>
+            <p class="overline">Developer tools</p>
+            <h3>Phasma Harness</h3>
+            <p>A desktop app I built to coordinate coding agents across providers. It bundles their tools and skills and routes work to different models from one workspace.</p>
+            <a class="underlink" href="https://github.com/christoskaramou/PhasmaHarness">Explore the source <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <div class="demo-shelf">
+          <div class="demo-head">
+            <p class="overline">Selected browser demos · WebGPU</p>
+            <a class="text-link" href="https://christoskaramou.github.io/PhasmaProjects/">All 50 playable demos <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="demos">
+            <li><a href="https://christoskaramou.github.io/PhasmaProjects/ShadowPuppeteer/">
+              <div class="demo-shot"><img src="assets/demo-shadow-puppeteer.webp" width="640" height="360" loading="lazy" alt=""></div>
+              <div class="demo-meta"><h4>Shadow Puppeteer</h4><span>Play <i aria-hidden="true">↗</i></span></div>
+              <p>Dynamic lantern shadow-casting puzzle on a lit stage</p>
+            </a></li>
+            <li><a href="https://christoskaramou.github.io/PhasmaProjects/Undertow/">
+              <div class="demo-shot"><img src="assets/demo-undertow.webp" width="640" height="360" loading="lazy" alt=""></div>
+              <div class="demo-meta"><h4>Undertow</h4><span>Play <i aria-hidden="true">↗</i></span></div>
+              <p>Momentum swing and water-skimming across a dusk harbour</p>
+            </a></li>
+            <li><a href="https://christoskaramou.github.io/PhasmaProjects/Loom/">
+              <div class="demo-shot"><img src="assets/demo-loom.webp" width="640" height="360" loading="lazy" alt=""></div>
+              <div class="demo-meta"><h4>Loom</h4><span>Play <i aria-hidden="true">↗</i></span></div>
+              <p>Row-by-row terrain weaving with shallow depth of field</p>
+            </a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="career section" aria-labelledby="career-title">
+      <div class="wrap career-grid">
+        <div class="career-heading">
+          <h2 id="career-title">Experience</h2>
+          <a class="text-link" href="assets/Christos-Karamoustos-CV.pdf">Full CV (PDF) <span aria-hidden="true">↗</span></a>
+        </div>
+        <ol class="roles">
+          <li>
+            <p class="role-meta"><span>Mar 2026 — Present</span><span>Larisa, Greece</span></p>
+            <h3>Phasma Engine</h3>
+            <p class="role-title">Independent Engine &amp; Game Developer</p>
+            <p>I’m developing an original game while expanding and refining PhasmaEngine.</p>
+          </li>
+          <li>
+            <p class="role-meta"><span>Jun 2024 — Mar 2026</span><span>Dublin, Ireland</span></p>
+            <h3>Huawei</h3>
+            <p class="role-title">R&amp;D Rendering Engineer</p>
+            <p>I developed native WebGPU functionality in C++ on Vulkan and helped shape the runtime architecture from the W3C WebGPU specification.</p>
+          </li>
+          <li>
+            <p class="role-meta"><span>Aug 2021 — Dec 2023</span><span>Middlesbrough, UK</span></p>
+            <h3>Double Eleven</h3>
+            <p class="role-title">Graphics Programmer</p>
+            <p>I wrote shaders and rendering code for PlayStation, Nintendo Switch, and Xbox ports, debugged CPU/GPU performance issues, and modernized legacy DirectX 11 and 12 code.</p>
+          </li>
+          <li>
+            <p class="role-meta"><span>Nov 2019 — Jun 2021</span><span>Leamington Spa, UK</span></p>
+            <h3>Pixel Toys</h3>
+            <p class="role-title">Graphics Programmer</p>
+            <p>I built Unity shaders and rendering systems for <cite>Warhammer 40,000: Battle Sister</cite>, optimized for Oculus Quest 1/2 and Rift, debugged DirectX 11 rendering, and researched multiview VR.</p>
+          </li>
+          <li>
+            <p class="role-meta"><span>Jun 2018 — Sep 2018</span><span>Cambridge, UK</span></p>
+            <h3>Arm</h3>
+            <p class="role-title">Graphics and Gaming Intern</p>
+            <p>I researched efficient rendering on Arm GPUs with Vulkan and OpenGL ES, including deployment with Unity and Unreal.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="background section" aria-label="Skills and background">
+      <div class="wrap background-grid">
+        <div>
+          <h2>Technical <em>toolkit</em></h2>
+          <dl class="toolkit">
+            <div><dt>Graphics</dt><dd>Vulkan, DirectX 11/12, WebGPU, HLSL, GLSL, Slang</dd></div>
+            <div><dt>Languages</dt><dd>C++20, C, C#, Lua, Python</dd></div>
+            <div><dt>Profiling</dt><dd>CPU/GPU profiling, Tracy, RenderDoc, PIX, Nsight</dd></div>
+            <div><dt>Build &amp; tools</dt><dd>CMake, Git, Jolt Physics, Recast/Detour</dd></div>
+          </dl>
+        </div>
+        <div class="education">
+          <h3>Education</h3>
+          <p>Studies in Computer Science &amp; Telecommunications<br><strong>University of Thessaly</strong></p>
+          <h3>Languages</h3>
+          <p>Greek — native<br>English — full professional proficiency</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <div class="wrap">
+      <div class="contact-main">
+        <div>
+          <h2>Get in <em>touch.</em></h2>
+          <a class="email" href="mailto:chriskarpap@gmail.com">chriskarpap@gmail.com <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/christoskaramoustos/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/christoskaramou">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="assets/Christos-Karamoustos-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="footer-line"><span>Christos Karamoustos · Larisa, Greece</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    </div>
+  </footer>
+</body>
+</html>
