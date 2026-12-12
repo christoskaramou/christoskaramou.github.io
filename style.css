@@ -147,7 +147,7 @@ h1 em { display: block; font-size: 1.19em; line-height: .96; color: #f2d6b6; }
 .projects { background: var(--wash); border-block: 1px solid var(--line); }
 .engine { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 100px); padding: clamp(28px, 4vw, 64px); color: var(--paper); background: #27312a; }
 .engine-intro h3 { margin: 17px 0 12px; font-size: clamp(2.2rem, 3.5vw, 3.7rem); font-weight: 510; line-height: 1.05; letter-spacing: -.065em; }
-.engine-intro > p:not(.eyebrow), .project-pair article > p:not(.overline), .roles li > p:last-child, .education p { font-size: 1rem; line-height: 1.65; }
+.engine-intro > p:not(.eyebrow), .project-pair article > p:not(.overline), .roles .role-title ~ p, .education p { font-size: 1rem; line-height: 1.65; }
 .engine-intro > p:not(.eyebrow) { color: #d8dfd3; max-width: 51ch; }
 .engine .underlink { margin-top: 17px; color: var(--accent); }
 .engine-spec { display: grid; align-content: center; }
@@ -186,7 +186,7 @@ h1 em { display: block; font-size: 1.19em; line-height: .96; color: #f2d6b6; }
 .role-meta { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; color: var(--muted); font-size: .74rem; line-height: 1.5; }
 .roles h3 { margin: 14px 0 2px; }
 .role-title { font-size: .99rem; line-height: 1.5; font-weight: 580; }
-.roles li > p:last-child { margin-top: 9px; max-width: 67ch; color: var(--muted); }
+.roles .role-title ~ p { margin-top: 9px; max-width: 67ch; color: var(--muted); }
 .background { padding-top: 0; }
 .background-grid { grid-template-columns: 1.1fr .9fr; border-top: 1px solid var(--line); padding-top: clamp(36px, 4vw, 68px); }
 .background h2 { font-size: clamp(2rem, 3.2vw, 3.3rem); }
